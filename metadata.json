@@ -1,0 +1,7 @@
+{
+  "name": "SamaTechnicien",
+  "description": "Plateforme d'excellence pour techniciens certifiés au Sénégal. Focus électricité Dakar.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
